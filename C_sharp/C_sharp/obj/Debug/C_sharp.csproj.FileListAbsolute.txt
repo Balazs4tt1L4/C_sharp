@@ -1,0 +1,7 @@
+C:\Users\balazsa\source\repos\C_sharp\C_sharp\bin\Debug\C_sharp.exe.config
+C:\Users\balazsa\source\repos\C_sharp\C_sharp\bin\Debug\C_sharp.exe
+C:\Users\balazsa\source\repos\C_sharp\C_sharp\bin\Debug\C_sharp.pdb
+C:\Users\balazsa\source\repos\C_sharp\C_sharp\obj\Debug\C_sharp.csproj.AssemblyReference.cache
+C:\Users\balazsa\source\repos\C_sharp\C_sharp\obj\Debug\C_sharp.csproj.CoreCompileInputs.cache
+C:\Users\balazsa\source\repos\C_sharp\C_sharp\obj\Debug\C_sharp.exe
+C:\Users\balazsa\source\repos\C_sharp\C_sharp\obj\Debug\C_sharp.pdb
